@@ -1,0 +1,52 @@
+{
+    "Estilos": {
+        "R&B": {
+            "Artistas": {
+                "The Weeknd": {
+                    "video": "https://youtu.be/2fDzCWNS3ig?si=BYSdkZkSKNFc8FrA",
+                    "sobre": "the_weeknd.txt"
+                },
+                "Sza": {
+                    "video": "https://youtu.be/MSRcC626prw?si=1JYRJ4Ui_lpC5pv9",
+                    "sobre": "sza.txt"
+                }
+            }
+        },
+        "Hip-Hop": {
+            "Artistas": {
+                "Snoop Dogg": {
+                    "video": "https://youtu.be/oGFVySHbeqA?si=oHcvfZMkvO_LSJTq",
+                    "sobre": "snoop_dogg.txt"
+                },
+                "50Cent": {
+                    "video": "https://youtu.be/5RDSkR8_AQ0?si=0SdT__fmFzoNeG9o",
+                    "sobre": "50cent.txt"
+                }
+            }
+        },
+        "neo soul": {
+            "Artistas": {
+                "Tyler the creator": {
+                    "video": "https://youtu.be/3lDqMx4rmFU?si=jGSh8zVzI8bWxh12",
+                    "sobre": "tyler_the_creator.txt"
+                },
+                "Kali uchis": {
+                    "video": "https://youtu.be/9f5zD7ZSNpQ?si=Lb_a-zpVW8Tgb5EZ",
+                    "sobre": "kali_uchis.txt"
+                }
+            }
+        },
+        "Pop": {
+            "Artistas": {
+                "Bruno mars": {
+                    "video": "https://youtu.be/lY5V4hSLWY8?si=ZffyD2hdJZZhma6n",
+                    "sobre": "bruno_mars.txt"
+                },
+                "Doja cat": {
+                    "video": "https://youtu.be/QZp2biJul1c?si=re68jIG2IrOV0dAl",
+                    "sobre": "doja_cat.txt"
+                }
+            }
+        }
+    }
+}
